@@ -1,0 +1,6 @@
+# Установщик Mendeley не входит в репозиторий
+Mendeley-Desktop-*.exe
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
